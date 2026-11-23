@@ -93,7 +93,7 @@ def download(payload: DownloadRequest, x_api_key: str = Header(default=None)):
 
     return StreamingResponse(
         stream_and_cleanup(),
-        media_type="application/octet-stream",
+        #media_type="application/octet-stream",
         headers={"Content-Disposition": f'attachment; filename="{filename}"'},
     )
 
